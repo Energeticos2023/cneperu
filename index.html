@@ -453,6 +453,8 @@ footer{margin-top:4rem;background:var(--noche);color:#A3A3AC}
 @media(prefers-reduced-motion:reduce){.rev{opacity:1;transform:none;transition:none}}
 a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--ambar);outline-offset:2px}
 </style>
+<link rel="stylesheet" href="membership.css">
+<script src="registration.js" defer></script>
 </head>
 <body>
 
@@ -490,7 +492,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{ou
       <h1>El futuro eléctrico del Perú <span class="amp">se construye en comunidad</span></h1>
       <p class="lead">De la instalación domiciliaria al panel fotovoltaico, del PLC al cerco eléctrico: aquí se encuentran los técnicos de las 12 especialidades, en las 25 regiones. Capacítate, comparte y trabaja a nivel nacional junto a <strong style="color:var(--glow)">ENERGÉTICOS</strong>.</p>
       <div class="hero-actions">
-        <a class="btn btn-amb" href="#membresia">⚡ Déjanos tus datos, te evaluamos</a>
+        <a class="btn btn-amb" href="#membresia">⚡ Inscríbete gratis</a>
         <a class="btn btn-eng" href="https://energeticos2023.github.io/CNEP-APP/?perfil=ingeniero#registro">👷‍♂️ Soy ingeniero: quiero unirme</a>
         <a class="btn btn-ghost" href="#especialidades">Explorar especialidades</a>
       </div>
@@ -682,8 +684,8 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{ou
   <!-- MEMBRESÍA -->
   <section id="membresia" class="rev">
     <div class="fase"><span class="term" aria-hidden="true"></span><code>PE — Membresía · Evaluación de socios</code></div>
-    <h2>Déjanos tus datos, te evaluamos y te invitamos a ser parte de la comunidad</h2>
-    <p class="intro">Buscamos técnicos de verdad: profesionales egresados de institutos y universidades, y también maestros de campo con trayectoria comprobada. Cada solicitud pasa por una evaluación antes de otorgar la condición de socio honorario.</p>
+    <h2>Tu experiencia suma. Inscríbete en CNEP.</h2>
+    <p class="intro">Únete a colegas de todo el Perú. Completa el registro gratuito en esta web: guardaremos tu solicitud y coordinación validará tu ingreso. Hay un lugar para ingenieros, técnicos, maestros con experiencia, estudiantes y empresas del sector.</p>
 
     <div class="inclusion">
       <span class="inc-ic">🤝</span>
@@ -716,96 +718,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{ou
         <div class="benef"><span class="num">B-04</span><div><h3>Comunidad y respaldo</h3><p>Colegas de todo el país para consultar, aprender y colaborar.</p></div></div>
       </div>
 
-      <form class="form-card" id="formMiembro">
-        <h3>Ficha de <span>evaluación del nuevo socio</span></h3>
-        <p>Completa tus datos con honestidad. Al enviar, se abrirá WhatsApp con tu ficha lista para la comunidad, que la revisará y te responderá con la invitación.</p>
-
-        <label for="fNombre">Nombre completo</label>
-        <input id="fNombre" type="text" placeholder="Ej. Juan Pérez Quispe" required autocomplete="name">
-
-        <div class="fila2">
-          <div>
-            <label for="fDni">DNI</label>
-            <input id="fDni" type="text" inputmode="numeric" maxlength="8" placeholder="8 dígitos" pattern="[0-9]{8}" required>
-          </div>
-          <div>
-            <label for="fCel">Celular / WhatsApp</label>
-            <input id="fCel" type="tel" inputmode="numeric" maxlength="9" placeholder="9 dígitos" pattern="[0-9]{9}" required autocomplete="tel">
-          </div>
-        </div>
-
-        <label for="fCorreo">Correo electrónico</label>
-        <input id="fCorreo" type="email" placeholder="tucorreo@gmail.com" required autocomplete="email">
-
-        <div class="fila2">
-          <div>
-            <label for="fRegion">Región</label>
-            <select id="fRegion" required>
-              <option value="" disabled selected>Selecciona</option>
-              <option>Amazonas</option><option>Áncash</option><option>Apurímac</option><option>Arequipa</option><option>Ayacucho</option><option>Cajamarca</option><option>Callao</option><option>Cusco</option><option>Huancavelica</option><option>Huánuco</option><option>Ica</option><option>Junín</option><option>La Libertad</option><option>Lambayeque</option><option>Lima</option><option>Loreto</option><option>Madre de Dios</option><option>Moquegua</option><option>Pasco</option><option>Piura</option><option>Puno</option><option>San Martín</option><option>Tacna</option><option>Tumbes</option><option>Ucayali</option>
-            </select>
-          </div>
-          <div>
-            <label for="fCiudad">Provincia / Ciudad</label>
-            <input id="fCiudad" type="text" placeholder="Ej. Camaná" required>
-          </div>
-        </div>
-
-        <label for="fNivel">Nivel de registro</label>
-        <select id="fNivel" required>
-          <option value="" disabled selected>¿Cómo te registras?</option>
-          <option>Titulado</option>
-          <option>Bachiller / Egresado</option>
-          <option>Empírico</option>
-        </select>
-
-        <div id="grpAcademico" hidden>
-          <label for="fInst">Institución de egreso (instituto / universidad)</label>
-          <input id="fInst" type="text" placeholder="Ej. SENATI, TECSUP, UNSA…">
-          <div class="fila2">
-            <div>
-              <label for="fCarrera">Carrera / programa</label>
-              <input id="fCarrera" type="text" placeholder="Ej. Electrotecnia Industrial">
-            </div>
-            <div>
-              <label for="fAnio">Año de egreso</label>
-              <input id="fAnio" type="text" inputmode="numeric" maxlength="4" placeholder="Ej. 2019">
-            </div>
-          </div>
-          <div id="grpTitulo" hidden>
-            <label for="fTitulo">N° de título o registro (si lo tienes a la mano)</label>
-            <input id="fTitulo" type="text" placeholder="Opcional">
-          </div>
-        </div>
-
-        <div id="grpEmpirico" hidden>
-          <label for="fAval">¿Quién puede dar fe de tu trabajo?</label>
-          <input id="fAval" type="text" placeholder="Ej. maestro, empresa o cliente de referencia">
-        </div>
-
-        <label for="fEsp">Especialidad principal</label>
-        <select id="fEsp" required>
-          <option value="" disabled selected>Selecciona tu especialidad</option>
-          <option>IIEE Domiciliarias</option><option>IIEE Comerciales</option><option>IIEE Industriales</option><option>Sistemas Fotovoltaicos</option><option>Domótica</option><option>Puesta a Tierra</option><option>Sistemas de Distribución</option><option>Sistemas PLC</option><option>Sistemas de Bombeo</option><option>Videovigilancia</option><option>Cercos Eléctricos</option><option>Cableado Estructurado</option>
-        </select>
-
-        <label for="fExp">Años de experiencia en campo</label>
-        <select id="fExp" required>
-          <option value="" disabled selected>Selecciona</option>
-          <option>Menos de 1 año</option><option>1 a 3 años</option><option>3 a 5 años</option><option>5 a 10 años</option><option>Más de 10 años</option>
-        </select>
-
-        <label for="fCert">Cursos o certificaciones adicionales (opcional)</label>
-        <input id="fCert" type="text" placeholder="Ej. curso de puesta a tierra, licencia de conducir…">
-
-        <label class="check">
-          <input id="fDeclara" type="checkbox" required>
-          <span>Declaro que la información brindada es verdadera y acepto pasar por la evaluación de la comunidad.</span>
-        </label>
-
-        <button class="btn btn-amb" type="submit">⚡ Enviar mi ficha para evaluación</button>
-        <p class="form-note">Membresía gratuita · Evaluación en un máximo de 7 días · Datos enviados solo a la comunidad</p>
-      </form>
+      <div id="registroRapido" data-source="web"></div>
     </div>
   </section>
 
@@ -813,8 +726,9 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{ou
   <section id="nuestra-comunidad" class="rev">
     <div class="fase"><span class="term" aria-hidden="true"></span><code>Red activa — Nuestra comunidad</code></div>
     <h2>Conoce a nuestra comunidad</h2>
-    <p class="intro">Estos son los socios honorarios que ya forman parte de la red, organizados por nivel de registro y por región. Elige un nivel, luego toca la región que quieras explorar. La lista crece con cada nueva inscripción.</p>
+    <p class="intro">Estos son los socios honorarios que ya forman parte de la red, organizados por nivel de registro y por región. Elige un nivel, luego toca la región que quieras explorar. El directorio muestra a los miembros aceptados que autorizaron publicar su perfil.</p>
 
+    <p class="directory-notice" id="directoryNotice" role="status" hidden></p>
     <div class="dir-niveles" role="tablist" aria-label="Nivel de registro">
       <button class="dir-nivel act" data-nivel="todos" role="tab" aria-selected="true"><span class="cnt" id="cntTodos">0</span><b>⚡ Todos</b><span>Comunidad completa</span></button>
       <button class="dir-nivel" data-nivel="Ingeniero" role="tab" aria-selected="false"><span class="cnt" id="cntIng">0</span><b>⚡ Ingenieros</b><span>Registro ING</span></button>
@@ -958,7 +872,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{ou
     </div>
   </div>
   <div class="foot-base">⏚ <a href="https://wa.me/51934608162" style="color:var(--glow);text-decoration:none">WhatsApp 983 926 721</a> · <a href="mailto:tecnicos.electricistas.del.peru@gmail.com" style="color:inherit;text-decoration:none">tecnicos.electricistas.del.peru@gmail.com</a> · <a href="https://www.facebook.com/profile.php?id=61579692151327" style="color:var(--glow);text-decoration:none">Facebook</a> · Perú</div>
-</footer>
+<p style="text-align:center;padding:1rem"><a href="admin.html">Acceso de coordinación</a></p></footer>
 
 <div class="lightbox" id="lightbox" role="dialog" aria-label="Foto ampliada">
   <button class="cerrar" aria-label="Cerrar">✕</button>
@@ -970,75 +884,75 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{ou
 const obs=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');obs.unobserve(e.target)}})},{threshold:.1});
 document.querySelectorAll('.rev').forEach(el=>obs.observe(el));
 
-// Formulario de evaluación de socios
-const selNivel=document.getElementById('fNivel');
-const grpA=document.getElementById('grpAcademico');
-const grpT=document.getElementById('grpTitulo');
-const grpE=document.getElementById('grpEmpirico');
-function ajustaNivel(){
-  const v=selNivel.value;
-  const acad=(v==='Titulado'||v==='Bachiller / Egresado');
-  grpA.hidden=!acad; grpT.hidden=(v!=='Titulado'); grpE.hidden=(v!=='Empírico');
-  document.getElementById('fInst').required=acad;
-  document.getElementById('fCarrera').required=acad;
-  document.getElementById('fAnio').required=acad;
-  document.getElementById('fAval').required=(v==='Empírico');
-}
-selNivel.addEventListener('change',ajustaNivel);
-
-// Tarjetas de nivel: clic → selecciona en el formulario
-document.querySelectorAll('.nivel-card').forEach(c=>{
-  c.addEventListener('click',()=>{
-    document.querySelectorAll('.nivel-card').forEach(o=>o.classList.remove('sel'));
-    c.classList.add('sel');
-    selNivel.value=c.dataset.nivel;
-    ajustaNivel();
-    document.getElementById('formMiembro').scrollIntoView({behavior:'smooth',block:'start'});
-  });
-});
-
-document.getElementById('formMiembro').addEventListener('submit',function(ev){
-  ev.preventDefault();
-  const g=id=>document.getElementById(id).value.trim();
-  const nivel=selNivel.value;
-  let msg='📋 *FICHA DE EVALUACIÓN — NUEVO SOCIO*\nComunidad Nacional de Electricistas del Perú\n\n'
-    +'👷 Nombre: '+g('fNombre')+'\n'
-    +'🪪 DNI: '+g('fDni')+'\n'
-    +'📱 Celular: '+g('fCel')+'\n'
-    +'✉️ Correo: '+g('fCorreo')+'\n'
-    +'📍 Región: '+g('fRegion')+' — '+g('fCiudad')+'\n\n'
-    +'🎓 Nivel de registro: '+nivel+'\n';
-  if(nivel==='Titulado'||nivel==='Bachiller / Egresado'){
-    msg+='🏫 Institución: '+g('fInst')+'\n📖 Carrera: '+g('fCarrera')+'\n📅 Año de egreso: '+g('fAnio')+'\n';
-    if(nivel==='Titulado'&&g('fTitulo'))msg+='🔖 N° título/registro: '+g('fTitulo')+'\n';
-  }
-  if(nivel==='Empírico'){msg+='🤝 Referencia laboral: '+g('fAval')+'\n';}
-  msg+='\n⚡ Especialidad: '+g('fEsp')+'\n🛠 Experiencia: '+g('fExp');
-  if(g('fCert'))msg+='\n📜 Certificaciones: '+g('fCert');
-  msg+='\n\n✅ Declara información verdadera y acepta la evaluación.';
-  window.open('https://wa.me/51934608162?text='+encodeURIComponent(msg),'_blank','noopener');
-});
-
-
-/* ============================================================
-   📋 LISTA DE SOCIOS DE LA COMUNIDAD — EDITAR AQUÍ
-   ------------------------------------------------------------
-   Para agregar un nuevo socio, copia una línea y cambia los datos.
-   nivel: "Ingeniero" | "Titulado" | "Bachiller" | "Empírico" | "Empresa"
-   region: escribe el nombre EXACTO de la región (ej. "Arequipa")
-   Agrega cada nuevo socio aprobado como una línea más.
-   ============================================================ */
+/* Respaldo de perfiles públicos previos. Las altas se gestionan en admin.html.
+   El directorio obtiene la lista vigente del servidor; este respaldo solo se
+   muestra con aviso si no se puede conectar. */
 const SOCIOS=[
-  {nombre:"Amilcar Peña", nivel:"Ingeniero", region:"Puno", ciudad:"Juliaca", especialidad:"Redes eléctricas de baja y media tensión · Diseño y supervisión"},
-  {nombre:"Leandro Bazán Zarazú", nivel:"Ingeniero", region:"Lima", ciudad:"Lima", especialidad:"Mantenimiento eléctrico"},
-  {nombre:"Victor Manuel Jimenez Cerpa", nivel:"Ingeniero", region:"Lima", ciudad:"Lima", especialidad:"Instalaciones eléctricas industriales"},
-  {nombre:"Cesar Estrada", nivel:"Ingeniero", region:"Piura", ciudad:"Piura", especialidad:"Diseño, supervisión y expedientes técnicos · Docente"},
-  {nombre:"Jaime Ramón Zapata Otoya", nivel:"Ingeniero", region:"Piura", ciudad:"Piura", especialidad:"Mantenimiento eléctrico"},
-  {nombre:"José Rafael Zeña Peche", nivel:"Ingeniero", region:"Áncash", ciudad:"Huaraz — Independencia", especialidad:"Instalaciones eléctricas, sistemas fotovoltaicos y mantenimiento"},
-  {nombre:"Jhorman Antonio Palomino Castillo", nivel:"Titulado", region:"Ica", ciudad:"Ica", especialidad:"Media y alta tensión"},
-  {nombre:"Pablo Cesar Choque Moran", nivel:"Titulado", region:"Ica", ciudad:"Ica", especialidad:"Instalaciones eléctricas domiciliarias"},
-  {nombre:"Giancarlo Martín Soraluz Manrique", nivel:"Empresa", region:"Lima", ciudad:"Lima", especialidad:"Capacitaciones para el sector eléctrico"},
+  {
+    "nombre": "Amilcar Peña",
+    "nivel": "Ingeniero",
+    "region": "Puno",
+    "ciudad": "Juliaca",
+    "especialidad": "Redes eléctricas de baja y media tensión · Diseño y supervisión"
+  },
+  {
+    "nombre": "Leandro Bazán Zarazú",
+    "nivel": "Ingeniero",
+    "region": "Lima",
+    "ciudad": "Lima",
+    "especialidad": "Mantenimiento eléctrico"
+  },
+  {
+    "nombre": "Victor Manuel Jimenez Cerpa",
+    "nivel": "Ingeniero",
+    "region": "Lima",
+    "ciudad": "Lima",
+    "especialidad": "Instalaciones eléctricas industriales"
+  },
+  {
+    "nombre": "Cesar Estrada",
+    "nivel": "Ingeniero",
+    "region": "Piura",
+    "ciudad": "Piura",
+    "especialidad": "Diseño, supervisión y expedientes técnicos · Docente"
+  },
+  {
+    "nombre": "Jaime Ramón Zapata Otoya",
+    "nivel": "Ingeniero",
+    "region": "Piura",
+    "ciudad": "Piura",
+    "especialidad": "Mantenimiento eléctrico"
+  },
+  {
+    "nombre": "José Rafael Zeña Peche",
+    "nivel": "Ingeniero",
+    "region": "Áncash",
+    "ciudad": "Huaraz — Independencia",
+    "especialidad": "Instalaciones eléctricas, sistemas fotovoltaicos y mantenimiento"
+  },
+  {
+    "nombre": "Jhorman Antonio Palomino Castillo",
+    "nivel": "Titulado",
+    "region": "Ica",
+    "ciudad": "Ica",
+    "especialidad": "Media y alta tensión"
+  },
+  {
+    "nombre": "Pablo Cesar Choque Moran",
+    "nivel": "Titulado",
+    "region": "Ica",
+    "ciudad": "Ica",
+    "especialidad": "Instalaciones eléctricas domiciliarias"
+  },
+  {
+    "nombre": "Giancarlo Martín Soraluz Manrique",
+    "nivel": "Empresa",
+    "region": "Lima",
+    "ciudad": "Lima",
+    "especialidad": "Capacitaciones para el sector eléctrico"
+  }
 ];
+const escapeMember=value=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 
 const REGIONES=["Amazonas","Áncash","Apurímac","Arequipa","Ayacucho","Cajamarca","Callao","Cusco","Huancavelica","Huánuco","Ica","Junín","La Libertad","Lambayeque","Lima","Loreto","Madre de Dios","Moquegua","Pasco","Piura","Puno","San Martín","Tacna","Tumbes","Ucayali"];
 let filNivel="todos", filRegion="todas";
@@ -1075,7 +989,7 @@ function pintaDirectorio(){
     return;
   }
   vacio.hidden=true;
-  cont.innerHTML=lista.map(s=>'<article class="socio-card"><span class="sc-nivel">'+nivelTag[s.nivel]+'</span><h3>'+s.nombre+'</h3><p>'+s.especialidad+'</p><span class="sc-reg">📍 '+s.region+(s.ciudad?' — '+s.ciudad:'')+'</span></article>').join('');
+  cont.innerHTML=lista.map(s=>'<article class="socio-card"><span class="sc-nivel">'+escapeMember(nivelTag[s.nivel]||s.nivel)+'</span><h3>'+escapeMember(s.nombre)+'</h3><p>'+escapeMember(s.especialidad)+'</p><span class="sc-reg">📍 '+escapeMember(s.region)+(s.ciudad?' — '+escapeMember(s.ciudad):'')+'</span></article>').join('');
 }
 document.querySelectorAll('.dir-nivel').forEach(b=>b.addEventListener('click',()=>{
   document.querySelectorAll('.dir-nivel').forEach(o=>{o.classList.remove('act');o.setAttribute('aria-selected','false')});
@@ -1083,7 +997,16 @@ document.querySelectorAll('.dir-nivel').forEach(b=>b.addEventListener('click',()
   filNivel=b.dataset.nivel;filRegion="todas";pintaDirectorio();
 }));
 pintaDirectorio();
-
+async function sincronizaMiembros(){
+ const notice=document.getElementById('directoryNotice');
+ try{
+  const members=[];let offset=0;
+  while(true){const response=await fetch('https://ihwxxnhonvcsofwuotcy.supabase.co/functions/v1/cnep-membership/directory?offset='+offset,{cache:'no-store',signal:AbortSignal.timeout(15000)});if(!response.ok)throw new Error('directory');const result=await response.json();if(!Array.isArray(result.members))throw new Error('directory');members.push(...result.members);if(result.members.length<500)break;offset+=500;}
+  SOCIOS.splice(0,SOCIOS.length,...members);pintaDirectorio();notice.hidden=true;
+ }catch{notice.hidden=false;notice.textContent='No pudimos actualizar el directorio. Se muestra la última lista disponible; vuelve a intentar en unos momentos.';}
+}
+sincronizaMiembros();setInterval(()=>{if(!document.hidden)sincronizaMiembros();},30000);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)sincronizaMiembros();});
 
 /* ============================================================
    🔑 CLAVE DE SOCIOS — EDITAR AQUÍ

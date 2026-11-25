@@ -1,36 +1,30 @@
-# ⚡ Comunidad Nacional de Electricistas del Perú (CNEP)
+# Comunidad Nacional de Electricistas del Perú (CNEP)
 
-Sitio web oficial de la comunidad que integra a técnicos electricistas de todas las regiones del Perú.
+Web pública: https://energeticos2023.github.io/cneperu/
 
-**Aliado estratégico:** ENERGÉTICOS · **App:** [TecGo](https://energeticos2023.github.io/Yacusol-app/)
+## Inscripción y membresía
+
+El formulario de una pantalla guarda inmediatamente cada solicitud como pendiente en la base independiente CNEP_Comunidad. No se necesita WhatsApp ni instalar una app para inscribirse.
+
+Coordinación entra a https://energeticos2023.github.io/cneperu/admin.html con su cuenta autorizada, valida los datos y acepta o rechaza. Al aceptar, la membresía se activa y el directorio publica el perfil si el solicitante lo autorizó. El directorio se actualiza automáticamente cada 30 segundos y al volver a la pestaña.
+
+No hay que editar HTML para agregar socios. La lista incrustada sirve solo como respaldo si la base no está disponible y se muestra un aviso en ese caso.
+
+La app https://energeticos2023.github.io/CNEP-APP/ usa el mismo registro y la misma base.
 
 ## Contenido
-- 12 especialidades IIEE con videos de YouTube
-- Videoteca del electricista (paneles solares, termas solares, carrera de electricidad y más)
-- Álbum de obras reales
-- Ficha de evaluación de nuevos socios (Titulados, Bachilleres y Empíricos) conectada a WhatsApp
-- Directorio "Nuestra comunidad" con filtros por nivel y por región
-- Cursos de capacitación
 
-## Cómo publicar en GitHub Pages
-1. Crear un repositorio nuevo (sugerido: `cnep-peru`).
-2. Subir el archivo `index.html` (todo está incluido dentro: logo y fotos van incrustados).
-3. Ir a **Settings → Pages → Branch: main → Save**.
-4. En unos minutos la web estará en: `https://TU-USUARIO.github.io/cnep-peru/`
+- Doce especialidades y videoteca eléctrica.
+- Álbum de obras y alianza con ENERGÉTICOS.
+- Capacitación y directorio por nivel y región.
+- Registro y panel privado de validación.
 
-## ✏️ Cómo agregar socios al directorio
-1. Abrir `index.html` en GitHub (botón del lápiz ✏️ para editar).
-2. Buscar el texto: `LISTA DE SOCIOS DE LA COMUNIDAD` (Ctrl+F).
-3. Copiar una línea de socio y cambiar los datos:
-   ```js
-   {nombre:"Nombre Apellidos", nivel:"Titulado", region:"Arequipa", ciudad:"Camaná", especialidad:"Sistemas Fotovoltaicos"},
-   ```
-   - `nivel` puede ser: `"Titulado"`, `"Bachiller"` o `"Empírico"`
-   - `region` debe escribirse igual que en la lista oficial (ej. `"La Libertad"`, `"Áncash"`)
-4. Borrar los socios de EJEMPLO cuando tengan los reales.
-5. Guardar (Commit changes). La web se actualiza sola en 1-2 minutos.
+## Desarrollo y publicación
+
+GitHub Pages publica la rama main. Se deben publicar index.html, membership.css, registration.js, admin.html, admin.js, service-worker.js, manifest.webmanifest y assets. La base y la función Edge se despliegan por separado.
+
+Arquitectura, operación, permisos, recuperación de acceso y pruebas: [backend/README.md](backend/README.md).
 
 ## Contacto
-- WhatsApp: 934 608 162
-- Correo: tecnicos.electricistas.del.peru@gmail.com
-- [Facebook](https://www.facebook.com/profile.php?id=61579692151327)
+
+tecnicos.electricistas.del.peru@gmail.com
