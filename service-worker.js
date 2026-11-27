@@ -1,4 +1,4 @@
-const CACHE='cnep-web-membership-v1';
+const CACHE='cnep-web-membership-v2';
 const FILES=['./','./index.html','./membership.css','./registration.js','./manifest.webmanifest','./assets/emblema-cnep.png','./assets/icon-192.png','./assets/icon-512.png'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES)));self.skipWaiting();});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>(k.startsWith('cnep-web-')||k.startsWith('cnep-registro-'))&&k!==CACHE).map(k=>caches.delete(k)))));self.clients.claim();});

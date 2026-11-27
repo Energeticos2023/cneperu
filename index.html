@@ -452,6 +452,20 @@ footer{margin-top:4rem;background:var(--noche);color:#A3A3AC}
 .rev.on{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){.rev{opacity:1;transform:none;transition:none}}
 a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--ambar);outline-offset:2px}
+
+/* Acceso visible al panel privado de coordinación */
+.nav-in .brand{flex-shrink:0}
+.nav-links{min-width:0;flex-wrap:wrap;justify-content:flex-end;gap:.45rem 1rem}
+.nav-links a.nav-admin{display:inline-flex;align-items:center;border:1px solid rgba(255,205,40,.55);border-radius:999px;padding:.45rem .85rem;color:var(--glow);font-weight:600;white-space:nowrap}
+.nav-links a.nav-admin:hover{background:rgba(255,205,40,.12);border-color:var(--glow)}
+.coordination-access{display:flex;align-items:center;justify-content:space-between;gap:1.6rem;margin:1.6rem 0 1.8rem;padding:1.5rem;background:#fff;border:1px solid var(--linea);border-left:5px solid var(--ambar);border-radius:var(--radio)}
+.coordination-access h3{font-family:'Archivo',sans-serif;font-size:1.12rem;line-height:1.3;margin-bottom:.4rem}
+.coordination-access p{font-size:1rem;max-width:42rem;color:#3A3A42}
+.coordination-access small{display:block;color:#62626b;font-size:.875rem;margin-top:.5rem}
+.coordination-access .btn{flex-shrink:0;white-space:nowrap}
+@media(max-width:1100px){.nav-links a:not(.nav-cta):not(.nav-admin){display:none}}
+@media(max-width:650px){.nav-in{flex-wrap:wrap}.nav-links{width:100%;justify-content:space-between}.coordination-access{align-items:stretch;flex-direction:column;gap:1rem;padding:1.25rem}.coordination-access .btn{justify-content:center;white-space:normal;text-align:center}}
+@media(prefers-reduced-motion:reduce){.coordination-access .btn{transition:none}}
 </style>
 <link rel="stylesheet" href="membership.css">
 <script src="registration.js" defer></script>
@@ -479,6 +493,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{ou
       <a href="#nuestra-comunidad">Comunidad</a>
       <a href="#bolsa-trabajo">🔒 Bolsa de Trabajo</a>
       <a class="nav-tecgo" href="https://energeticos2023.github.io/Yacusol-app/" target="_blank" rel="noopener">App TecGo</a>
+      <a class="nav-admin" href="admin.html">Coordinación</a>
       <a class="nav-cta" href="#membresia">⚡ Hazte miembro</a>
     </div>
   </div>
@@ -727,6 +742,8 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{ou
     <div class="fase"><span class="term" aria-hidden="true"></span><code>Red activa — Nuestra comunidad</code></div>
     <h2>Conoce a nuestra comunidad</h2>
     <p class="intro">Estos son los socios honorarios que ya forman parte de la red, organizados por nivel de registro y por región. Elige un nivel, luego toca la región que quieras explorar. El directorio muestra a los miembros aceptados que autorizaron publicar su perfil.</p>
+
+    <div class="coordination-access" id="coordination-access"><div><h3>Coordinación de la comunidad</h3><p>Revisa las solicitudes de inscripción, valida los datos y acepta a los nuevos socios desde tu panel privado.</p><small>Acceso exclusivo para la cuenta de coordinación autorizada.</small></div><a class="btn btn-amb" href="admin.html">Aceptar nuevos socios</a></div>
 
     <p class="directory-notice" id="directoryNotice" role="status" hidden></p>
     <div class="dir-niveles" role="tablist" aria-label="Nivel de registro">
